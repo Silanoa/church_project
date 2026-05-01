@@ -1,0 +1,48 @@
+.home-page-generosity {
+  padding: 60px 45px;
+  background: white;
+}
+
+@media (min-width: 992px) {
+  .home-page-generosity {
+    padding: 70px 100px;
+  }
+}
+
+.home-page-generosity h2 {
+  color: var(--nda-primary);
+  text-align: center;
+  font-weight: 700;
+}
+
+.home-page-generosity p {
+  text-align: center;
+  font-size: 18px;
+}
+
+.home-page-generosity blockquote {
+  margin: 25px auto 0;
+  max-width: 760px;
+  padding: 18px 22px;
+  border-left: 4px solid var(--nda-accent);
+  background: var(--nda-bg);
+  border-radius: 8px;
+  font-style: italic;
+}
+
+.home-page-generosity-verse {
+  margin: 18px auto 0;
+  max-width: 760px;
+  text-align: center;
+}
+
+.home-page-generosity-verse-text {
+  display: block;
+  font-weight: 600;
+}
+
+.home-page-generosity-verse-ref {
+  display: block;
+  margin-top: 6px;
+  opacity: 0.8;
+}

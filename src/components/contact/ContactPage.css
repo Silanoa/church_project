@@ -1,0 +1,9 @@
+.contact-page {
+  font-family: var(--nda-font-body);
+  margin-bottom: 30px;
+}
+
+.contact-map {
+  border-radius: 10px;
+  overflow: hidden;
+}

@@ -1,0 +1,63 @@
+.home-page-meeting-times {
+  text-align: center;
+  padding: 50px 45px;
+}
+
+@media (min-width: 992px) {
+  .home-page-meeting-times {
+    padding: 50px 100px;
+  }
+}
+
+.home-page-meeting-times h2 {
+  font-weight: 700;
+  color: var(--nda-primary);
+}
+
+.home-page-meeting-times h3 {
+  font-family: var(--nda-font-body);
+}
+
+.what-to-expect-button {
+  color: var(--nda-primary);
+  margin: 0 auto;
+  border-color: var(--nda-primary);
+  margin-bottom: 30px;
+  box-shadow: none;
+}
+
+.what-to-expect-button:hover {
+  background-color: var(--nda-primary) !important;
+  border-color: var(--nda-primary) !important;
+  color: white;
+}
+
+.what-to-expect-button:active {
+  background-color: var(--nda-primary) !important;
+  border-color: var(--nda-primary) !important;
+  color: white;
+}
+
+.key-figure-card {
+  background: white;
+  border: 1px solid rgba(0, 0, 0, 0.06);
+  border-radius: 12px;
+  padding: 18px 14px;
+  height: 100%;
+}
+
+.key-figure-number {
+  font-family: var(--nda-font-heading);
+  font-weight: 700;
+  font-size: 26px;
+  line-height: 1.1;
+}
+
+.key-figure-label {
+  margin-top: 6px;
+  opacity: 0.85;
+}
+
+.what-to-expect-button:focus {
+  box-shadow: none;
+}

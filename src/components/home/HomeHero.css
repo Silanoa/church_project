@@ -1,0 +1,66 @@
+.home-hero {
+  position: relative;
+  min-height: 420px;
+  margin-left: -10px;
+  margin-right: -10px;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  color: white;
+  background: url("/images/photo_2_2026-05-01_14-05-33.jpg") center / cover no-repeat;
+}
+
+.home-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0.58), rgba(0, 0, 0, 0.35));
+}
+
+.home-hero-inner {
+  position: relative;
+  z-index: 1;
+  padding: 64px 45px;
+  max-width: 960px;
+}
+
+@media (min-width: 992px) {
+  .home-hero {
+    margin-left: -100px;
+    margin-right: -100px;
+    min-height: 460px;
+  }
+
+  .home-hero-inner {
+    padding: 72px 100px;
+  }
+}
+
+.home-hero-kicker {
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  font-weight: 600;
+  opacity: 0.92;
+  margin: 0 0 16px;
+}
+
+.home-hero-title {
+  margin: 0 auto;
+  max-width: 20ch;
+  font-weight: 700;
+  line-height: 1.08;
+}
+
+.home-hero-subtitle {
+  margin: 18px 0 0;
+  font-size: 18px;
+  opacity: 0.92;
+}
+
+.home-hero-actions {
+  margin-top: 28px;
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  flex-wrap: wrap;
+}

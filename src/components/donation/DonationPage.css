@@ -1,0 +1,7 @@
+.donation-blessing {
+  margin: 22px 0 0;
+  padding: 18px 22px;
+  border-left: 4px solid var(--nda-accent);
+  background: var(--nda-bg);
+  border-radius: 10px;
+}

@@ -1,0 +1,67 @@
+.homepage-text {
+  padding: 50px 45px;
+}
+
+@media (min-width: 992px) {
+  .homepage-text {
+    padding: 50px 100px;
+  }
+}
+
+.homepage-text.about {
+  background-color: var(--nda-primary);
+  color: white;
+}
+
+.homepage-text.vision {
+  background-color: #e6e6e6;
+  color: black;
+}
+
+.homepage-text h3 {
+  font-weight: 700;
+  text-align: center;
+}
+
+.homepage-text p {
+  font-size: 18px;
+  text-align: center;
+}
+
+.homepage-text span {
+  font-style: italic;
+}
+
+.homepage-text.about a {
+  color: white;
+}
+
+.homepage-text.vision a {
+  color: black;
+}
+
+.homepage-text.about hr {
+  border: 1px solid white;
+  width: 20%;
+  margin: 15px auto;
+}
+
+.homepage-text.vision hr {
+  border: 1px solid black;
+  width: 20%;
+  margin: 15px auto;
+}
+
+.homepage-text-image {
+  display: block;
+  width: 100%;
+  max-width: 520px;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin: auto auto 0;
+}
+
+.home-page-story-row .homepage-text {
+  min-height: 520px;
+}
